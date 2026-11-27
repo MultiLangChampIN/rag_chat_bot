@@ -1,0 +1,17 @@
+langchain
+# Requires Python 3.10+
+# Installing the groq integration
+langchain-groq
+dotenv
+langchain[google-genai]
+streamlit
+pydantic
+typing
+langchain_community
+langchain-google-community
+langgraph
+pypdf
+beautifulsoup4
+wikipedia
+langchain-text-splitters
+langchain-chroma
